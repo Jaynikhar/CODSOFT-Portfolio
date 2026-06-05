@@ -16,9 +16,6 @@ A personal portfolio website built using HTML and CSS to showcase my skills, pro
 - HTML
 - CSS
 
-## 📸 Screenshot
-![Portfolio Screenshot](assets/screenshot1.png)
-![Portfolio Screenshot](assets/screenshot2.png)
 
 ## 📂 Folder Structure
 portfolio/
