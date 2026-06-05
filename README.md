@@ -23,7 +23,7 @@ portfolio/
 │── style.css  
 │── profile.jpg  
 │── resume.pdf  
-│── assets
+
 ## 👨‍💻 Author
 Jay Nikhar
 
